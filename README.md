@@ -1,3 +1,21 @@
+ <p align="center">
+  <img src="./assets/iconNormus.ico" alt="Normus logo" width="130">
+</p>
+
+<h1 align="center">Normus</h1>
+
+<p align="center">
+  Desktop application for automating school disciplinary document generation.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-23-ED8B00?logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaFX-23.0.2-007396" alt="JavaFX">
+  <img src="https://img.shields.io/badge/Maven-Build-C71A36?logo=apachemaven&logoColor=white" alt="Maven">
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D6" alt="Windows">
+</p>
+
+--- 
 # Normus
 
 Desktop application for generating standardized school disciplinary documents, built with Java and JavaFX.
