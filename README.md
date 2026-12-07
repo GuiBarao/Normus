@@ -16,10 +16,6 @@
 </p>
 
 --- 
-# Normus
-
-Desktop application for generating standardized school disciplinary documents, built with Java and JavaFX.
-
 ## Project overview
 
 Normus was developed as an academic project to address a real administrative need at a public school in Dourados, Brazil. School staff had to manually prepare disciplinary warnings and suspension notices, repeatedly entering student information and formatting documents.
